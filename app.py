@@ -71,6 +71,7 @@ def logout():
 
 @app.route('/')
 def home():
+    
 
     connection = get_database_connection()
 
